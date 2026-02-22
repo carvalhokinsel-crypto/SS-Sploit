@@ -26,7 +26,7 @@ MainTab:CreateSlider({
    Flag = "SpeedSlider",
    Callback = function(Value)
       local player = game.Players.LocalPlayer
-      if player.Character and player.Character:FindFirstChild("Humanoid") then
+      if player.Character and player.Character:FindFirstChild("Humanoid") thenl
          player.Character.Humanoid.WalkSpeed = Value
       end
    end,
@@ -523,6 +523,51 @@ MM2Tab:CreateButton({
 })
 
 -- ╔══════════════════════════════╗
+-- ║         PRISON LIFE          ║
+-- ╚══════════════════════════════╝
+local PrisonTab = Window:CreateTab("Prison Life", 4483362458)
+
+PrisonTab:CreateButton({
+   Name = "Selenium Hub",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/zenss555a/script/refs/heads/main/Prison-Life.lua", true))()
+   end,
+})
+
+PrisonTab:CreateButton({
+   Name = "Flash Hub",
+   Callback = function()
+      loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/6da93390f1d0e855"))()
+   end,
+})
+
+-- ╔══════════════════════════════╗
+-- ║      NATURAL DISASTER        ║
+-- ╚══════════════════════════════╝
+local NaturalTab = Window:CreateTab("Natural Disaster", 4483362458)
+
+NaturalTab:CreateButton({
+   Name = "ApocHub",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/ApocHub/ApocHub/refs/heads/main/ApocHubMain"))()
+   end,
+})
+
+NaturalTab:CreateButton({
+   Name = "AXE Hub",
+   Callback = function()
+      loadstring(game:HttpGet('https://raw.githubusercontent.com/zeroidxx/axe-hub/refs/heads/main/axehub%20nds.txt'))()
+   end,
+})
+
+NaturalTab:CreateButton({
+   Name = "DD Hub",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/ddario66/Test/refs/heads/main/Nature%20disaster"))()
+   end,
+})
+
+-- ╔══════════════════════════════╗
 -- ║   ESCAPE TSUNAMI BRAINROTS   ║
 -- ╚══════════════════════════════╝
 local TsunamiTab = Window:CreateTab("Escape Tsunami", 4483362458)
@@ -604,25 +649,4 @@ ExtrasTab:CreateButton({
       ab.TextColor3 = Color3.new(0, 1, 1)
       ab.TextSize = 20
 
-      local bb = game:service'VirtualUser'
-      game:service'Players'.LocalPlayer.Idled:connect(function()
-         bb:CaptureController()
-         bb:ClickButton2(Vector2.new())
-         ab.Text = "Roblox tried kicking you but I didn't let them!"
-         wait(2)
-         ab.Text = "Status: Active"
-      end)
-
-      Rayfield:Notify({
-         Title = "Anti-AFK",
-         Content = "Anti-AFK ativado com sucesso! ✅",
-         Duration = 3,
-      })
-   end,
-})
-
-Rayfield:Notify({
-   Title = "SS Sploit",
-   Content = "Carregado com sucesso! ✅",
-   Duration = 5,
-})
+      local bb = ga
