@@ -649,4 +649,25 @@ ExtrasTab:CreateButton({
       ab.TextColor3 = Color3.new(0, 1, 1)
       ab.TextSize = 20
 
-      local bb = ga
+      local bb = ga = game:service'VirtualUser'
+      game:service'Players'.LocalPlayer.Idled:connect(function()
+         bb:CaptureController()
+         bb:ClickButton2(Vector2.new())
+         ab.Text = "Roblox tried kicking you but I didn't let them!"
+         wait(2)
+         ab.Text = "Status: Active"
+      end)
+
+      Rayfield:Notify({
+         Title = "Anti-AFK",
+         Content = "Anti-AFK ativado com sucesso! ✅",
+         Duration = 3,
+      })
+   end,
+})
+
+Rayfield:Notify({
+   Title = "SS Sploit",
+   Content = "Carregado com sucesso! ✅",
+   Duration = 5,
+})
